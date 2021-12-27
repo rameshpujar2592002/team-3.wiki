@@ -1,0 +1,1 @@
+![SMILY](https://st.depositphotos.com/1787196/2514/i/600/depositphotos_25142717-stock-photo-3d-cartoon-cute-yellow-ball.jpg)
